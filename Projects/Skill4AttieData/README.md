@@ -22,6 +22,9 @@ The `data_map.md` is mirrored in
   - [data_map.md](attie-data/data_map.md)
 - [Creating attie-data skill](create_skill.md)
 
+21 Oct 2026: **WORK IN PROGRESS** - The GitHub repo [`AttieLabData`](https://github.com/AttieLab-Systems-Genetics/AttieLabData) and repos linked to it have been updated. Please use these to update `attie-data` skill.
+[This would not run on Heureka--quota exceeded?]
+
 ## Understanding Skills, Tools, and Apps
 
 Skills refer to the abilities and knowledge individuals possess, while tools are physical or software aids that help complete tasks. Apps, on the other hand, are specific software applications designed to perform particular functions, often utilizing both skills and tools to enhance user experience and productivity.

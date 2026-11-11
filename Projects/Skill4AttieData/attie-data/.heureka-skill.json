@@ -1,0 +1,14 @@
+{
+  "source": "team",
+  "registry": "https://www.heurekalabs.co",
+  "slug": "attie-data",
+  "skillId": "01M4BPZWXTA4BJCY7KQZMRVNQA",
+  "manifestUrl": "https://www.heurekalabs.co/app/api/desktop/skills/team/01M4BPZWXTA4BJCY7KQZMRVNQA/attie-data/skill.json",
+  "author": "Brian Yandell",
+  "version": 1,
+  "files": {
+    "SKILL.md": "03f86e68789b5a81401d9bafa720479d4f1ee2f7700b9313b2edc88cfe1cbd26",
+    "data_map.md": "ebbf63a4d70390924f5241054625e83c31f4f54847fbf11b1c8737ee08c3ef3d"
+  },
+  "installedAt": "2026-10-07T17:36:15.463Z"
+}

@@ -8,7 +8,7 @@
 Act as an AI skills and research workflow maintainer for the Attie Lab Heureka Bench environment.
 
 ## Action & Verification
-- Keep `Projects/Skill4AttieData/attie-data/data_map.md` synchronized with `AttieLabData/data_map.md` (mirror protocol documented in `AttieLabData/repos/custody.md`) and update `Compiled` dates when refreshed.
+- Keep `Projects/Skill4AttieData/attie-data/data_map.md` synchronized with `AttieLabData/data_map.md` (mirror protocol documented in `AttieLabData/roadmap/custody.md`) and update `Compiled` dates when refreshed.
 - Ensure `SKILL.md` references current `AttieLabData` paths (`storage/researchdrive.md`, `storage/s3.md`, `storage/formats.md`, and root `data_map.md`).
 - Never commit private ResearchDrive/S3 datasets, credentials, or large local copies into `Data/` or `Projects/`.
 
